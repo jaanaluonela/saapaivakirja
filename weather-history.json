@@ -702,5 +702,49 @@
     "rain": 4.2,
     "wind": 22.0,
     "humidity": null
+  },
+  {
+    "city": "Lahti",
+    "date": "2026-12-03",
+    "temp": "4.4",
+    "weather": "🌧️ Sateista",
+    "notes": "",
+    "automatic": true,
+    "rain": 7.7,
+    "wind": 23.0,
+    "humidity": null
+  },
+  {
+    "city": "Vääksy",
+    "date": "2026-12-03",
+    "temp": "4.0",
+    "weather": "🌧️ Sateista",
+    "notes": "",
+    "automatic": true,
+    "rain": 7.0,
+    "wind": 23.8,
+    "humidity": null
+  },
+  {
+    "city": "Lahti",
+    "date": "2026-12-04",
+    "temp": "1.9",
+    "weather": "⛅ Puolipilvistä",
+    "notes": "",
+    "automatic": true,
+    "rain": 0.0,
+    "wind": 14.8,
+    "humidity": null
+  },
+  {
+    "city": "Vääksy",
+    "date": "2026-12-04",
+    "temp": "1.8",
+    "weather": "⛅ Puolipilvistä",
+    "notes": "",
+    "automatic": true,
+    "rain": 0.0,
+    "wind": 13.0,
+    "humidity": null
   }
 ]

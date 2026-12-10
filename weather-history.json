@@ -834,5 +834,27 @@
     "rain": 1.5,
     "wind": 34.2,
     "humidity": null
+  },
+  {
+    "city": "Lahti",
+    "date": "2026-12-09",
+    "temp": "-2.6",
+    "weather": "⛅ Puolipilvistä",
+    "notes": "",
+    "automatic": true,
+    "rain": 0.0,
+    "wind": 24.1,
+    "humidity": null
+  },
+  {
+    "city": "Vääksy",
+    "date": "2026-12-09",
+    "temp": "-2.3",
+    "weather": "⛅ Puolipilvistä",
+    "notes": "",
+    "automatic": true,
+    "rain": 0.0,
+    "wind": 30.2,
+    "humidity": null
   }
 ]

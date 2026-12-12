@@ -878,5 +878,27 @@
     "rain": 0.5,
     "wind": 24.8,
     "humidity": null
+  },
+  {
+    "city": "Lahti",
+    "date": "2026-12-11",
+    "temp": "-2.7",
+    "weather": "❄️ Lumisadetta",
+    "notes": "",
+    "automatic": true,
+    "rain": 3.4,
+    "wind": 25.2,
+    "humidity": null
+  },
+  {
+    "city": "Vääksy",
+    "date": "2026-12-11",
+    "temp": "-2.5",
+    "weather": "❄️ Lumisadetta",
+    "notes": "",
+    "automatic": true,
+    "rain": 2.9,
+    "wind": 24.8,
+    "humidity": null
   }
 ]
